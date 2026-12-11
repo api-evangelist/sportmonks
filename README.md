@@ -66,7 +66,7 @@
 
 Sportmonks is a Dutch sports data provider (Deventer, Netherlands) delivering developer-friendly REST APIs for football/soccer, cricket, and motorsport (Formula 1). The platform serves 30,000+ active users and 20,000+ developers building livescore portals, fantasy games, betting platforms, sports media products, and analytics tools. Sportmonks emphasizes fast real-time updates (<15 seconds), 99.9% uptime, transparent per-league pricing, and a forever-free tier covering selected leagues. APIs use JSON over REST with API token authentication via either an Authorization header or an `api_token` query parameter, and support fine-grained response shaping through filters, includes, and field selection.
 
-**Areas:** Cricket · Data · Developer-Friendly · Football · Formula 1 · Live Scores · Motorsports · Real-Time · Soccer · Sports · Sports Data · Statistics
+**Areas:** Cricket · Data · Football · Formula 1 · Live Scores · Motorsports · Real-Time · Soccer · Sports · Sports Data · Statistics
 
 ## Sportmonks on APIs.io
 
@@ -98,15 +98,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Sportmonks Agentic Access](https://apis.io/agentic-access/sportmonks/sportmonks-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (13)
 
 The data models the API reads and writes.
 
 - [Sportmonks Fixture](https://apis.io/schemas/sportmonks/sportmonks-fixture/)
+- [FixtureCollection](https://apis.io/schemas/sportmonks/sportmonks-fixture-collection/)
+- [FixtureEnvelope](https://apis.io/schemas/sportmonks/sportmonks-fixture-envelope/)
 - [Sportmonks League](https://apis.io/schemas/sportmonks/sportmonks-league/)
+- [LeagueCollection](https://apis.io/schemas/sportmonks/sportmonks-league-collection/)
+- [LeagueEnvelope](https://apis.io/schemas/sportmonks/sportmonks-league-envelope/)
 - [Sportmonks Livescore](https://apis.io/schemas/sportmonks/sportmonks-livescore/)
 - [Sportmonks Player](https://apis.io/schemas/sportmonks/sportmonks-player/)
+- [PlayerCollection](https://apis.io/schemas/sportmonks/sportmonks-player-collection/)
+- [PlayerEnvelope](https://apis.io/schemas/sportmonks/sportmonks-player-envelope/)
 - [Sportmonks Team](https://apis.io/schemas/sportmonks/sportmonks-team/)
+- [TeamCollection](https://apis.io/schemas/sportmonks/sportmonks-team-collection/)
+- [TeamEnvelope](https://apis.io/schemas/sportmonks/sportmonks-team-envelope/)
 
 #### JSON Structure (1)
 
@@ -159,6 +167,21 @@ Postman and Open Collection request collections.
 - [Sportmonks Football Fixtures Standings API](https://apis.io/collections/sportmonks/postman-sportmonks-standings-api/)
 - [Sportmonks Football Fixtures Teams API](https://apis.io/collections/sportmonks/postman-sportmonks-teams-api/)
 
+#### Overlays (10)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Sportmonks Fixtures Api Phrasing Overlay](https://apis.io/overlays/sportmonks/sportmonks-fixtures-api-phrasing-overlay/)
+- [Sportmonks Leagues Api Phrasing Overlay](https://apis.io/overlays/sportmonks/sportmonks-leagues-api-phrasing-overlay/)
+- [Sportmonks Livescores Api Phrasing Overlay](https://apis.io/overlays/sportmonks/sportmonks-livescores-api-phrasing-overlay/)
+- [Sportmonks Odds Api Phrasing Overlay](https://apis.io/overlays/sportmonks/sportmonks-odds-api-phrasing-overlay/)
+- [Sportmonks Players Api Phrasing Overlay](https://apis.io/overlays/sportmonks/sportmonks-players-api-phrasing-overlay/)
+- [Sportmonks Predictions Api Phrasing Overlay](https://apis.io/overlays/sportmonks/sportmonks-predictions-api-phrasing-overlay/)
+- [Sportmonks Schedules Api Phrasing Overlay](https://apis.io/overlays/sportmonks/sportmonks-schedules-api-phrasing-overlay/)
+- [Sportmonks Seasons Api Phrasing Overlay](https://apis.io/overlays/sportmonks/sportmonks-seasons-api-phrasing-overlay/)
+- [Sportmonks Standings Api Phrasing Overlay](https://apis.io/overlays/sportmonks/sportmonks-standings-api-phrasing-overlay/)
+- [Sportmonks Teams Api Phrasing Overlay](https://apis.io/overlays/sportmonks/sportmonks-teams-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -173,11 +196,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Sportmonks Authentication](https://apis.io/security/sportmonks/sportmonks-authentication/)
 - [Sportmonks Domain Security](https://apis.io/security/sportmonks/sportmonks-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Sportmonks Plans Pricing](https://apis.io/plans/sportmonks/sportmonks-plans-pricing/)
+- [Sportmonks Price Estimates](https://apis.io/plans/sportmonks/sportmonks-price-estimates/)
 
 #### Rate limits (1)
 
@@ -197,8 +221,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.sportmonks.com/)
 - [Documentation](https://docs.sportmonks.com/)
-- [Getting started](https://docs.sportmonks.com/football/welcome/introduction)
 - [Pricing](https://www.sportmonks.com/football-api/)
+- [Changelog](https://www.sportmonks.com/glossary/changelog/)
 - [Blog](https://www.sportmonks.com/blogs/)
 - [Terms of service](https://www.sportmonks.com/terms-of-service/)
 - [Privacy policy](https://www.sportmonks.com/privacy-policy/)
@@ -207,18 +231,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.3** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 55.1 |
+| Discoverability | 64.3 |
+| Contract quality | 60.0 |
 | Contract governance | 27.3 |
-| Operational transparency | 42.1 |
+| Operational transparency | 45.2 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 52.6 |
+| Access clarity | 80.9 |
 
-**Agent readiness 25.1** — agent-aware
+**Agent readiness 25.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -234,7 +258,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | na |
 | Delegated Identity | — |
@@ -243,8 +267,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sportmonks/](https://apis.io/providers/sportmonks/).
 
