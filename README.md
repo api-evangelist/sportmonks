@@ -221,6 +221,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.sportmonks.com/)
 - [Documentation](https://docs.sportmonks.com/)
+- [Getting started](https://docs.sportmonks.com/v3/welcome/getting-started)
 - [Pricing](https://www.sportmonks.com/football-api/)
 - [Changelog](https://www.sportmonks.com/glossary/changelog/)
 - [Blog](https://www.sportmonks.com/blogs/)
